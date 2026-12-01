@@ -1,4 +1,4 @@
-# HotelPulse — previsão de cancelamentos
+﻿# HotelPulse — previsão de cancelamentos
 
 Projeto acadêmico para estimar a possibilidade de cancelamento de reservas. A base contém 119.390 reservas, com chegadas entre 2015 e 2017. O alvo `is_canceled` indica cancelamento (1) ou não cancelamento (0).
 
@@ -6,7 +6,6 @@ Projeto acadêmico para estimar a possibilidade de cancelamento de reservas. A b
 
 - `dados/hotels.csv`: base de reservas.
 - `notebooks/treinamento_hotelpulse.ipynb`: preparação, seis experimentos, avaliação e treinamento do modelo publicado.
-- `resultados_experimentos.csv`: tabela produzida pelo notebook.
 - `modelos/hotelpulse_hgb.joblib`: pipeline treinado do experimento 6.
 - `app.py`: aplicativo Streamlit.
 - `requirements.txt`: dependências.
