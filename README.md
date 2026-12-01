@@ -9,7 +9,6 @@ Projeto acadêmico para estimar a possibilidade de cancelamento de reservas. A b
 - `modelos/hotelpulse_hgb.joblib`: pipeline treinado do experimento 6.
 - `app.py`: aplicativo Streamlit.
 - `requirements.txt`: dependências.
-- `Slides.pdf`: apresentação do trabalho.
 - `registros_previsoes.csv`: histórico criado na primeira previsão pelo aplicativo.
 
 ## Instalação e execução
