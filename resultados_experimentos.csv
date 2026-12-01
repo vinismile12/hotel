@@ -1,0 +1,7 @@
+﻿Experimento,Modelo,O que mudou,Acurácia,Precisão,Recall,F1,VP,FP,VN,FN,Observação
+1,Regressão logística,Modelo de referência; todas as variáveis,0.7924954981364378,0.789865871833085,0.5992085924250989,0.6814529090324655,5300,1410,13624,3545,Avaliado no mesmo conjunto de teste
+2,Árvore de decisão,Árvore com pesos balanceados,0.7862138280497508,0.6608187134502924,0.8687394007914075,0.7506471938650906,7684,3944,11090,1161,Avaliado no mesmo conjunto de teste
+3,Random Forest,100 árvores com pesos balanceados,0.7937518321537753,0.7061421960454354,0.7590729225551159,0.7316515011169836,6714,2794,12240,2131,Avaliado no mesmo conjunto de teste
+4,Árvore sem company,"Mesma árvore do experimento 2, sem a coluna company",0.786130072448595,0.6607050730868443,0.8687394007914075,0.7505738705738706,7684,3946,11088,1161,Avaliado no mesmo conjunto de teste
+5,Árvore com metade do treino,"Mesma árvore do experimento 2, com 50% das linhas de treino",0.7922442313329704,0.6769959897921983,0.8397964951950254,0.7496593833577232,7428,3544,11490,1417,Avaliado no mesmo conjunto de teste
+6,HistGradientBoosting,Codificação ordinal e pesos balanceados,0.8045981825034549,0.6911186316655996,0.8542679479932165,0.7640813024572758,7556,3377,11657,1289,Modelo publicado
